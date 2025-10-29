@@ -33,3 +33,14 @@ cyclistic-analysis/
 
 ### Results
 Expected conversion rate of 10-15% could yield 230,000-350,000 new annual members.
+
+## Data Files
+
+Due to file size limitations, the raw data files are not included in this repository. 
+
+**To reproduce this analysis:**
+1. Download the original Divvy trip data from [link to data source]
+2. Place the CSV files in a `data/raw/` folder
+3. Run the notebooks in order (01, 02, 03)
+
+The dataset used includes 12 months of trip data from October 2020 to September 2021.
